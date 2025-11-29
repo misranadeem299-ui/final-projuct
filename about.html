@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Matias - Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <body>
+    <div class="main-content">
+        
+        <header class="navbar">
+            <div class="logo">Matias</div>
+            <nav>
+                <a href="home.html">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="work.html">WORK</a>
+                <a href="services.html" class="active">SERVICES</a>
+                <a href="Testimonial.html">TESTIMONIAL</a>
+                <a href="blog.html">BLOG</a>
+                <a href="contact.html">CONTACT</a>
+            </nav>
+            <button class="cta-button">Let's Talk →</button>
+            <div class="menu-toggle">☰</div>
+        </header>
+
+ 
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="star">✱</div>
+      <h1 class="hero-title">
+        I'm David Matias, I'm a Brand & Webflow Designer.<br/>
+        Currently residing in the lush Victoria Street London, Matias operates globally and is
+        ready to take on any design challenge.
+      </h1>
+
+      <div class="hero-tabs">
+        <button class="tab active">ABOUT</button>
+        <button class="tab">EXPERIENCE</button>
+        <button class="tab">EDUCATION</button>
+        <button class="tab">SKILLS</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERSONAL CARD -->
+  <section class="personal-wrap">
+    <div class="personal-card">
+      <div class="left-illustration">
+        <!-- use the uploaded image path below -->
+        <img src=" c:\Users\User\Downloads\personal-infothumb-2653662e (1).png" alt="character on chair" />
+      </div>
+
+      <div class="right-info">
+        <h2>Personal Info</h2>
+        <p class="lead">
+          Neque porro quisquam est, qui dolorem ipsum quia dolor sit consectetur, aliquam
+          quaerat voluptatem. Ut enim ad minima veniam, exercitationem laboriosam, nisi ut aliquid ex ea autem velit esse quam nihil.
+        </p>
+
+        <div class="info-grid">
+          <div class="info-box">
+            <label>Email</label>
+            <div class="info-value">Matias998@Gmail.Com</div>
+          </div>
+          <div class="info-box">
+            <label>Phone</label>
+            <div class="info-value">+(2) 871 382 023</div>
+          </div>
+
+          <div class="info-box">
+            <label>Location</label>
+            <div class="info-value">Victoria Street London</div>
+          </div>
+          <div class="info-box follow">
+            <label>Follow</label>
+            <div class="icons">● ● ● ●</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTTOM STAT BAR -->
+  <footer class="stat-bar">
+    Worldwide languages ✱ 1520 + Project Completed ✱ 1020+ Satisfied Clients ✱ 80+ Team Members ✱
+  </footer>
+
+  <!-- small script for tab hover animation toggles (optional) -->
+  <script>
+    document.querySelectorAll('.hero-tabs .tab').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        document.querySelectorAll('.hero-tabs .tab').forEach(b=>b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
+
+
